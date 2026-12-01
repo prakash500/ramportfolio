@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ram Sivaramakrishnan: supply chain planning and AI for small businesses</title>
+  <meta name="description" content="25 years in demand planning and supply chain systems. Now helping small businesses use AI to keep the right stock on the shelf.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Big+Shoulders+Stencil+Display:wght@800;900&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="mark" href="#">Ram S.</a>
+    <nav aria-label="Sections">
+      <a href="#bring">What I bring</a>
+      <a href="#ai-work">AI in planning</a>
+      <a href="#experience">Experience</a>
+      <a href="#training">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="stencil">Ramalingam<br>Sivaramakrishnan</h1>
+        <p class="lede">For 25 years I’ve made sure the right product is on the shelf at the right time, for a global manufacturer with demanding supply chains. Now I want to give that same planning to the bakery, the hardware store and the shop that still orders from a spreadsheet, with AI doing the heavy lifting.</p>
+        <p class="hero-links">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="quiet" href="#bring">What I can help with</a>
+        </p>
+      </div>
+
+      <figure class="label plan" aria-labelledby="plan-cap">
+        <div class="label-head">
+          <span>Weekly stock plan</span>
+          <span>Oat milk, 1 L cases</span>
+        </div>
+        <div class="plan-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col"></th><th scope="col">Wk 1</th><th scope="col">Wk 2</th><th scope="col">Wk 3</th><th scope="col">Wk 4</th><th scope="col">Wk 5</th><th scope="col">Wk 6</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Forecast</th><td>14</td><td>15</td><td>15</td><td class="spike">22</td><td>16</td><td>15</td></tr>
+              <tr><th scope="row">Arriving</th><td>20</td><td>–</td><td>12</td><td>–</td><td>20</td><td>–</td></tr>
+              <tr class="proj"><th scope="row">Left on shelf</th><td>18</td><td>3</td><td>0</td><td class="short">−22</td><td>−18</td><td>−33</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="stamp" aria-hidden="true">Short</p>
+        <p class="plan-note"><strong>AI’s note:</strong> sales jump about 40% in week 4 every year, around the school holidays. Order 35 more cases this week to cover weeks 4 to 6.</p>
+        <figcaption id="plan-cap">An example of the planning I’ve done for years in Oracle Demantra and ASCP, shrunk to the size of one café.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ WHAT I BRING ============ -->
+    <section id="bring" class="bring">
+      <h2>Where a planner helps a small business</h2>
+      <div class="bring-grid">
+        <div class="label slip">
+          <h3>Knowing what will sell</h3>
+          <p>I’ve built statistical forecasts from booking history and run a monthly sales and operations planning (S&amp;OP) cycle for years. A small shop has the same data in its till and its invoices. AI can now read it without a planning system that costs six figures.</p>
+        </div>
+        <div class="label slip">
+          <h3>Ordering the right amount</h3>
+          <p>Too little stock means empty shelves; too much ties up cash and goes stale. I’ve designed inventory projections, bill-of-materials explosions and excess-and-obsolete reporting. The same logic, set up simply, tells an owner what to reorder and when.</p>
+        </div>
+        <div class="label slip">
+          <h3>Reports owners will actually read</h3>
+          <p>I’ve built executive dashboards in OBIEE and late-order alerts that went out by email. For a small business that means one short message on Monday morning: what sold, what’s running low and what’s late.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW I WORK ============ -->
+    <section class="route">
+      <h2>How I’d work with a business</h2>
+      <ol class="route-steps">
+        <li><h3>Look at the numbers they already have</h3><p>Sales history, invoices, the order spreadsheet. Usually more than the owner thinks.</p></li>
+        <li><h3>Find the item that hurts</h3><p>The one that keeps running out, or the one that keeps getting thrown away.</p></li>
+        <li><h3>Set up a simple plan with AI</h3><p>ChatGPT and a spreadsheet: a forecast, a reorder point, a weekly check.</p></li>
+        <li><h3>Check it against real weeks</h3><p>Compare what it predicted with what actually sold, and adjust. I’ve done this every month for years.</p></li>
+        <li><h3>Teach the owner to run it</h3><p>So it keeps working after I’ve gone.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ AI WORK ============
+         These describe how AI applies to planning work. They make no
+         claims about delivered results. If you have real numbers from
+         your own AI work, add a "Result:" line to that card.              -->
+    <section id="ai-work" class="work">
+      <h2>AI in supply chain planning</h2>
+      <p class="section-intro">Where I’m applying AI to the planning problems I’ve worked on for 25 years. Each one starts the way a planning change always does: a clear question, real data, and a check against what actually happened.</p>
+
+      <article class="label project">
+        <h3>A planning agent that explains shortages</h3>
+        <p class="meta">Oracle AI Agent Studio, Fusion SCM</p>
+        <p><strong>The problem:</strong> planners spend the first hour of the day digging through exception messages to work out why an item is short and what to do about it.</p>
+        <p><strong>The approach:</strong> an agent that reads the plan output, supply and demand pegging and open purchase orders, then answers in plain words. For example: “Item A is short in week 4 because a supplier order slipped two weeks; there’s stock at another site.”</p>
+        <p><strong>How I check it:</strong> give it the same exceptions an experienced planner has already worked, and compare its explanations with theirs.</p>
+      </article>
+
+      <article class="label project">
+        <h3>Forecast review before the S&amp;OP meeting</h3>
+        <p class="meta">ChatGPT, booking history, statistical forecast</p>
+        <p><strong>The problem:</strong> statistical forecasts miss holidays, promotions and one-off large orders, and reviewing every series by hand before S&amp;OP takes days.</p>
+        <p><strong>The approach:</strong> export booking history and the baseline forecast, and have the model flag the series where they disagree and suggest likely causes (seasonality, an outlier order, a lost customer). The planner accepts or rejects each suggestion.</p>
+        <p><strong>How I check it:</strong> backtesting. Hold back the last few months of history, forecast them, and measure the error against what actually shipped.</p>
+      </article>
+
+      <article class="label project">
+        <h3>Exception reports people actually read</h3>
+        <p class="meta">ChatGPT, BI Publisher output</p>
+        <p><strong>The problem:</strong> late-order and excess-and-obsolete reports run to hundreds of lines, and the important five get lost.</p>
+        <p><strong>The approach:</strong> turn the report into a one-page Monday summary: the biggest risks, what changed since last week and who needs to act.</p>
+        <p><strong>How I check it:</strong> every number in the summary has to tie back to the source report. If it doesn’t, the summary doesn’t go out.</p>
+      </article>
+
+      <article class="label project">
+        <h3>Demand planning for a business without a planning system</h3>
+        <p class="meta">ChatGPT and a spreadsheet</p>
+        <p><strong>The problem:</strong> a small shop has years of sales in its till and invoices, but orders by gut feel, so it runs out of some things and throws others away.</p>
+        <p><strong>The approach:</strong> the stock plan at the top of this page. A weekly forecast from the sales export, a reorder point per item and a short note on what to order and when.</p>
+        <p><strong>How I check it:</strong> run it for a few weeks alongside the owner’s usual ordering and compare stock-outs and waste.</p>
+      </article>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="experience">
+      <h2>Experience</h2>
+
+      <div class="employer">
+        <div class="employer-head">
+          <h3>Global medical device manufacturer</h3>
+          <p>2006 – now</p>
+        </div>
+        <p class="employer-about">Company name withheld under NDA.</p>
+
+        <div class="role">
+          <h4>Sr Business Systems Analyst, Supply Chain Planning <span>2014 – now</span></h4>
+          <ul>
+            <li>Led the functional side of an end-to-end Oracle Demand Management Cloud implementation.</li>
+            <li>Designed the monthly S&amp;OP process and the annual budget planning process.</li>
+            <li>Run Demantra statistical forecasting: levels, custom hierarchies, custom series, new orgs loaded from booking history.</li>
+            <li>Upgraded Demantra from 7.1.3.4 to 12.2.x and took part in the ASCP re-implementation.</li>
+            <li>Built APCC planning reports: multilevel BOM explosion, inventory projections, item and resource horizontal plans.</li>
+            <li>Calculated average selling price from revenue and rebate data in OBIEE and fed it back into Demantra.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <h4>Sr Oracle Programmer Analyst, Business Intelligence <span>2010 – 2013</span></h4>
+          <ul>
+            <li>Built executive and role-based dashboards in OBIEE across finance, operations and manufacturing.</li>
+            <li>Designed data warehouse loads with Informatica and DAC, star and snowflake models, and dashboard security.</li>
+          </ul>
+        </div>
+
+        <div class="role">
+          <h4>Sr Oracle Programmer Analyst <span>2006 – 2009</span></h4>
+          <ul>
+            <li>Built item, BOM and routing conversions from legacy systems, and FedEx and UPS shipping interfaces.</li>
+            <li>Built a real-time data collection system for shop-floor transactions and a product life cycle system for item statuses.</li>
+            <li>Built automated late-order and excess-and-obsolete reports, broken out and sent to each operating unit.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="employer">
+        <div class="employer-head">
+          <h3>Global IT services firm</h3>
+          <p>2001 – 2006</p>
+        </div>
+        <div class="role">
+          <h4>IT Analyst, for an industrial manufacturing client <span>2003 – 2006</span></h4>
+          <ul>
+            <li>Designed an export and receiving integration between Oracle and 40 supplier sites.</li>
+            <li>Built order defaulting rules, approval workflows and multilingual iStore notifications; led onsite–offshore coordination.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <h4>Assistant Systems Engineer, for an advertising agency client <span>2001 – 2003</span></h4>
+          <ul>
+            <li>Built the production, media and client-servicing systems for an advertising agency.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout label">
+        <p><strong>Speaker, Oracle Modern Supply Chain Experience 2017, San Jose.</strong> Presented a customer’s experience with Oracle’s planning analytics (APCC).</p>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section id="training" class="training">
+      <h2>Certifications and training</h2>
+      <div class="training-grid">
+        <div>
+          <h3>Certifications</h3>
+          <ul>
+            <li>Basics of Supply Chain Management (APICS)</li>
+            <li>Oracle Certified Associate</li>
+            <li>ITIL Foundation v3</li>
+            <li>Informatica PowerCenter 8 Level 2 Developer</li>
+          </ul>
+          <h3 class="gap">Oracle Cloud</h3>
+          <ul>
+            <li>Oracle AI Agent Studio</li>
+            <li>Oracle Cloud SCM: Supply Chain Planning</li>
+            <li>Oracle Cloud SCM: Inventory Management</li>
+            <li>Oracle Cloud SCM: Manufacturing</li>
+            <li>Oracle Cloud SCM: Procurement</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Oracle University</h3>
+          <ul>
+            <li>BI Applications 7.9: Develop a Data Warehouse</li>
+            <li>BI Server Administrator: Build Repositories</li>
+            <li>BI Presentation Services: Reports and Dashboards</li>
+            <li>BI Publisher 11g Fundamentals</li>
+            <li>Data Integrator 11g: Integration and Administration</li>
+            <li>Building OA Framework Applications; J2EE with 10g</li>
+            <li>Enterprise Asset Management Fundamentals</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>B.E. Electronics, Poona University</li>
+            <li>Project at BITS Pilani: a virtual reality prototype built from an 8085 microprocessor, op-amps and a stepper motor.</li>
+          </ul>
+          <h3 class="gap">Tools</h3>
+          <p>Oracle EBS, ASCP, Demantra, APCC, Demand Management Cloud, OBIEE, BI Publisher, Informatica, SQL, PL/SQL, Oracle AI Agent Studio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact">
+      <h2>Running out of the wrong things?</h2>
+      <p>Tell me what keeps selling out or piling up. I’ll tell you what the numbers say, and whether AI can help.</p>
+      <p><a class="btn btn-light" href="mailto:ram.siv@gmail.com">ram.siv@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>

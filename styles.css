@@ -1,0 +1,235 @@
+/* ---------- tokens: shipping carton ---------- */
+:root {
+  --kraft: #cdaa7d;
+  --kraft-deep: #b38f62;
+  --kraft-line: #a98458;
+  --label: #fbf9f4;
+  --ink: #231c14;
+  --ink-soft: #4a3f33;
+  --stamp: #b3261e;
+  --plan: #1f4e8c;
+
+  --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --stencil: "Big Shoulders Stencil Display", "Big Shoulders Display", sans-serif;
+  --text: "IBM Plex Sans", system-ui, sans-serif;
+
+  --measure: 36rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  background-color: var(--kraft);
+  /* faint corrugation + fibre so it reads as cardboard, not flat tan */
+  background-image:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.025) 0 2px, transparent 2px 9px),
+    radial-gradient(rgba(60,40,20,.08) 1px, transparent 1.4px);
+  background-size: auto, 7px 7px;
+}
+
+h1, h2, h3, h4 { margin: 0; line-height: 1; }
+h2 {
+  font-family: var(--display); font-weight: 900;
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  letter-spacing: .005em;
+  margin-bottom: 2rem; max-width: 18ch;
+}
+h3 { font-family: var(--display); font-weight: 800; font-size: 1.6rem; letter-spacing: .01em; margin-bottom: .6rem; }
+p { margin: 0 0 1rem; }
+
+a { color: var(--ink); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--plan); outline-offset: 3px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: var(--label); padding: .5rem 1rem; z-index: 10; }
+
+main > section {
+  max-width: 74rem; margin: 0 auto;
+  padding: 5rem clamp(1.25rem, 5vw, 4rem);
+}
+/* packing-tape seam between sections */
+main > section + section { border-top: 2px dashed var(--kraft-line); }
+
+.section-intro { max-width: var(--measure); margin-top: -1rem; margin-bottom: 2.5rem; }
+
+/* a white shipping label */
+.label {
+  background: var(--label);
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 6px 14px -6px rgba(60,40,20,.45);
+}
+
+/* ---------- header ---------- */
+.top {
+  max-width: 74rem; margin: 0 auto;
+  padding: 1.25rem clamp(1.25rem, 5vw, 4rem);
+  display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .75rem 1.5rem;
+  font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: .04em;
+}
+.mark { text-decoration: none; font-family: var(--stencil); font-size: 1.6rem; }
+.top nav { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; }
+.top nav a { text-decoration: none; }
+.top nav a:hover { text-decoration: underline; }
+
+/* ---------- hero ---------- */
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem); align-items: center;
+  padding-top: 3rem !important;
+}
+.stencil {
+  font-family: var(--stencil); font-weight: 900;
+  font-size: clamp(2.2rem, 12.5cqi, 6rem);
+  line-height: .9; letter-spacing: .01em;
+  margin-bottom: 1.75rem;
+  color: var(--ink);
+  mix-blend-mode: multiply;
+  overflow-wrap: break-word;
+}
+.hero-text { container-type: inline-size; }
+.lede { max-width: var(--measure); font-size: 1.15rem; }
+.hero-links { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
+
+.btn {
+  display: inline-block; text-decoration: none;
+  font-family: var(--display); font-weight: 800; font-size: 1.25rem; letter-spacing: .03em;
+  background: var(--ink); color: var(--label);
+  padding: .7rem 1.4rem; border-radius: 2px;
+}
+.btn:hover { background: var(--plan); }
+.btn-light { background: var(--label); color: var(--ink); }
+.btn-light:hover { background: var(--ink); color: var(--label); }
+.quiet { font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: .03em; }
+
+/* the planning sheet */
+.plan { position: relative; margin: 0; padding: 1.25rem 1.25rem 1.1rem; transform: rotate(.6deg); }
+.label-head {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: .03em;
+  border-bottom: 3px solid var(--ink); padding-bottom: .5rem; margin-bottom: .25rem;
+}
+.label-head span:last-child { color: var(--ink-soft); font-weight: 600; }
+.plan-scroll { overflow-x: auto; }
+.plan table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .95rem; }
+.plan th, .plan td { padding: .5rem .45rem; text-align: right; border-bottom: 1px solid #e4dccd; white-space: nowrap; }
+.plan thead th { font-weight: 500; color: var(--ink-soft); font-size: .85rem; }
+.plan tbody th { text-align: left; font-weight: 500; }
+.plan .spike { color: var(--plan); font-weight: 600; }
+.plan .proj td, .plan .proj th { font-weight: 600; border-bottom: 0; }
+.plan .short { color: var(--label); background: var(--stamp); }
+.plan .proj td.short ~ td { color: var(--stamp); }
+
+.stamp {
+  position: absolute; left: 42%; top: -1.5rem; background: rgba(251,249,244,.6);
+  font-family: var(--stencil); font-weight: 900; font-size: 2.1rem; letter-spacing: .08em;
+  color: var(--stamp); border: 3px solid var(--stamp); border-radius: 4px;
+  padding: 0 .5rem; line-height: 1.2;
+  transform: rotate(-9deg); opacity: .85; mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.plan-note {
+  margin: 1rem 0 0; padding: .75rem .9rem;
+  border-left: 4px solid var(--plan); background: #eef2f8;
+  font-size: .95rem;
+}
+.plan figcaption { margin-top: .9rem; font-size: .85rem; color: var(--ink-soft); }
+
+/* ---------- what I bring ---------- */
+.bring-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.slip { padding: 1.5rem 1.5rem 1.25rem; border-top: 8px solid var(--ink); }
+.slip:nth-child(2) { margin-top: 2rem; }
+.slip:nth-child(3) { margin-top: 1rem; }
+.slip p { margin: 0; font-size: 1rem; }
+
+/* ---------- route (a real sequence) ---------- */
+.route-steps {
+  list-style: none; padding: 0; margin: 0; counter-reset: s;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem;
+  position: relative;
+}
+.route-steps::before { /* the route line */
+  content: ""; position: absolute; left: 1.1rem; right: 1.1rem; top: 1.1rem;
+  border-top: 3px dashed var(--ink);
+}
+.route-steps li { counter-increment: s; position: relative; padding-top: 3.25rem; }
+.route-steps li::before {
+  content: counter(s);
+  position: absolute; top: 0; left: 0;
+  width: 2.25rem; height: 2.25rem; display: grid; place-items: center;
+  background: var(--ink); color: var(--label); border-radius: 50%;
+  font-family: var(--display); font-weight: 900; font-size: 1.25rem;
+}
+.route-steps h3 { font-size: 1.35rem; }
+.route-steps p { font-size: .98rem; margin: 0; }
+
+/* ---------- AI work ---------- */
+.work { }
+.project { padding: 1.5rem 1.75rem; margin-bottom: 1.5rem; max-width: 50rem; position: relative; }
+.project .meta { font-family: var(--display); font-weight: 600; font-size: 1.05rem; color: var(--ink-soft); letter-spacing: .03em; margin-bottom: .75rem; }
+.project p:last-child { margin-bottom: 0; }
+.project.draft { background: transparent; box-shadow: none; border: 2px dashed var(--ink-soft); }
+.project.draft::after {
+  content: "Draft: replace";
+  position: absolute; top: -1rem; right: 1rem; background: var(--kraft);
+  font-family: var(--stencil); font-weight: 900; font-size: 1.2rem; letter-spacing: .06em;
+  color: var(--stamp); border: 2px solid var(--stamp); padding: 0 .4rem; transform: rotate(-4deg);
+}
+
+/* ---------- experience ---------- */
+.employer { margin-bottom: 3.5rem; max-width: 56rem; }
+.employer-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;
+  border-bottom: 3px solid var(--ink); padding-bottom: .5rem; margin-bottom: 1rem;
+}
+.employer-head h3 { font-size: clamp(1.7rem, 3vw, 2.2rem); margin: 0; }
+.employer-head p { margin: 0; font-family: var(--display); font-weight: 800; font-size: 1.3rem; }
+.employer-about { font-style: italic; color: var(--ink-soft); }
+.role { margin-top: 1.5rem; }
+.role h4 { font-family: var(--text); font-weight: 600; font-size: 1.05rem; line-height: 1.4; margin-bottom: .4rem; }
+.role h4 span { font-weight: 400; color: var(--ink-soft); margin-left: .5rem; white-space: nowrap; }
+.role ul { margin: 0; padding-left: 1.15rem; }
+.role li { margin-bottom: .3rem; max-width: 44rem; }
+.role li::marker { color: var(--ink-soft); }
+
+.callout { padding: 1.25rem 1.5rem; max-width: 44rem; border-left: 8px solid var(--plan); }
+.callout p { margin: 0; }
+
+/* ---------- training ---------- */
+.training-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
+.training ul { list-style: none; padding: 0; margin: 0; }
+.training li { padding: .45rem 0; border-bottom: 1px solid var(--kraft-line); font-size: .98rem; }
+.training h3 { font-size: 1.4rem; }
+.training .gap { margin-top: 2rem; }
+.training p { font-size: .98rem; }
+
+/* ---------- contact: the dark end of the box ---------- */
+.contact {
+  max-width: none !important;
+  background: var(--ink); color: var(--label);
+  padding-top: 5rem !important; padding-bottom: 6rem !important;
+  border-top: 0 !important;
+}
+.contact > * { max-width: 66rem; margin-left: auto; margin-right: auto; }
+.contact h2 { margin-left: auto; margin-right: auto; max-width: 66rem; }
+.contact > p:first-of-type { font-size: 1.15rem; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 900px) {
+  .hero, .bring-grid, .training-grid { grid-template-columns: minmax(0, 1fr); }
+  .slip:nth-child(n) { margin-top: 0; }
+  .plan { transform: none; }
+  .route-steps { grid-template-columns: 1fr; gap: 1.75rem; }
+  .route-steps::before { left: 1.1rem; right: auto; top: 1rem; bottom: 1rem; border-top: 0; border-left: 3px dashed var(--ink); }
+  .route-steps li { padding-top: 0; padding-left: 3.5rem; }
+  main > section { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+}
+@media (max-width: 480px) {
+  .stamp { font-size: 1.6rem; }
+}
