@@ -124,6 +124,14 @@
       </article>
 
       <article class="label project">
+        <h3>Supplier emails into the plan</h3>
+        <p class="meta">OpenAI API, purchase order data</p>
+        <p><strong>The problem:</strong> suppliers report delays and changed ship dates by email, and the plan keeps the old date until someone retypes it. By then the shortage is already a surprise.</p>
+        <p><strong>The approach:</strong> read each supplier email, pull out the PO number, line, quantity and new promise date, match it to the open order, and queue the change for a buyer to approve. Anything it can’t match goes to a person, not into the plan.</p>
+        <p><strong>How I check it:</strong> run a month of past supplier emails through it and compare every extracted date and quantity with what the buyers actually entered.</p>
+      </article>
+
+      <article class="label project">
         <h3>Demand planning for a business without a planning system</h3>
         <p class="meta">ChatGPT and a spreadsheet</p>
         <p><strong>The problem:</strong> a small shop has years of sales in its till and invoices, but orders by gut feel, so it runs out of some things and throws others away.</p>
